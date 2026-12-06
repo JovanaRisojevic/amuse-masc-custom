@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 from setuptools import setup
 
-
 name = "amuse-masc"
 author = "Steven Rieder"
 author_email = "steven+masc@rieder.nl"
